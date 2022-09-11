@@ -3,8 +3,11 @@
 
 下载链接
 [Windows 7+](https://f001.backblazeb2.com/file/geph4-dl/Geph4Releases/4.4.20/geph-windows-4.4.20-setup.exe)
+
 [macOS 10.10+](https://f001.backblazeb2.com/file/geph4-dl/Geph4Releases/4.4.20/geph-macos-4.4.20.dmg)
+
 [Linux amd64](https://f001.backblazeb2.com/file/geph4-dl/Geph4Releases/4.4.20/geph-linux64-4.4.20.tar.xz)
+
 [Android APK](https://f001.backblazeb2.com/file/geph4-dl/Geph4Releases/4.4.20/geph-android-4.4.20.apk)
 为什么用迷雾通？
 高度私密
